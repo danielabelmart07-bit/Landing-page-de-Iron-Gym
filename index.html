@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iron Gym - Precision Strength</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Inter:wght@400;500&family=JetBrains+Mono:wght@500&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+    try {
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#3cd7ff",           /* Ajustado para mayor contraste */
+                        "primary-bright": "#a8e8ff",
+                        "on-primary": "#001f27",
+                        "background": "#121414",
+                        "surface": "#121414",
+                        "surface-container": "#1e2020",
+                        "surface-container-low": "#1a1c1c",
+                        "surface-container-lowest": "#0c0f0f",
+                        "on-surface": "#f0f0f0",        /* Mejorado de #e2e2e2 */
+                        "on-surface-variant": "#d1dada",/* Mejorado de #bbc9cf */
+                        "outline": "#a3b1b6",           /* Subido de #859398 para WCAG AA */
+                        "outline-variant": "#3c494e"
+                    },
+                    spacing: {
+                        "container-padding-mobile": "20px",
+                        "container-padding-desktop": "48px",
+                        "gutter": "24px",
+                        "section-gap": "80px"
+                    },
+                    fontFamily: {
+                        "display": ["Montserrat", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "mono": ["JetBrains Mono", "monospace"]
+                    }
+                }
+            }
+        }
+    } catch(_e) {}
+    </script>
+    <style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+        .hero-gradient {
+            background: linear-gradient(180deg, rgba(18,20,20,0.4) 0%, rgba(18,20,20,0.95) 100%);
+        }
+        .primary-glow {
+            box-shadow: 0 0 20px rgba(60, 215, 255, 0.35);
+        }
+        /* Estilos de foco accesible */
+        a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+            outline: 2px solid #3cd7ff !important;
+            outline-offset: 4px !important;
+        }
+    </style>
+</head>
+<body class="font-body bg-background text-on-surface antialiased selection:bg-primary selection:text-on-primary">
+
+    <!-- Header / Navbar -->
+    <header class="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-md border-b border-white/10 px-container-padding-mobile md:px-container-padding-desktop py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="#" class="font-display text-2xl font-extrabold text-primary tracking-tighter" aria-label="Iron Gym Inicio">
+                IRON GYM
+            </a>
+            <nav aria-label="Navegación principal" class="hidden md:block">
+                <ul class="flex gap-gutter items-center">
+                    <li><a href="#" class="text-sm uppercase tracking-wider text-on-surface-variant hover:text-primary hover:underline underline-offset-8 decoration-2 decoration-primary transition-all">Inicio</a></li>
+                    <li><a href="#servicios" class="text-sm uppercase tracking-wider text-on-surface-variant hover:text-primary hover:underline underline-offset-8 decoration-2 decoration-primary transition-all">Servicios</a></li>
+                    <li><a href="#planes" class="text-sm uppercase tracking-wider text-on-surface-variant hover:text-primary hover:underline underline-offset-8 decoration-2 decoration-primary transition-all">Planes</a></li>
+                    <li><a href="#contacto" class="text-sm uppercase tracking-wider text-on-surface-variant hover:text-primary hover:underline underline-offset-8 decoration-2 decoration-primary transition-all">Contacto</a></li>
+                </ul>
+            </nav>
+            <a href="#planes" class="bg-primary text-on-primary px-6 py-2 font-bold tracking-tighter hover:brightness-110 active:scale-95 transition-all text-sm uppercase">
+                Únete Ahora
+            </a>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="relative min-h-screen w-full flex items-center justify-center overflow-hidden pt-20" aria-label="Introducción">
+            <div class="absolute inset-0 bg-cover bg-center -z-10" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDrJbPLW6VEtKAK2u6vNPieuuWHfqvggp2EbqW3wCzZo-yj_dOE1AVP9C47VzVjs-cGxIkHvunCdwHMsq9vRXm_huwQELDYXAvY9TpNGTwgQ8V48UhvB9HatVSLWW27AfQJxTpCpwXOP96oW1hoQB7W0wBo_25glFwFN96lsZmCVjrLuv82sVdei_tLO0WygjBtrfp8iqa00yTNO67NpkoYsPOGGeEpWNgcRwnQRc9bw43lvdRK78sx')"></div>
+            <div class="absolute inset-0 hero-gradient -z-10"></div>
+            
+            <div class="relative z-10 text-center px-container-padding-mobile md:px-0 max-w-4xl mx-auto">
+                <h1 class="font-display text-4xl md:text-6xl font-extrabold mb-4 text-white uppercase tracking-tighter leading-tight">
+                    Supera tus límites
+                </h1>
+                <p class="text-lg md:text-xl text-on-surface-variant mb-10 max-w-2xl mx-auto">
+                    Entrenamiento de fuerza de alta intensidad para atletas comprometidos.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#contacto" class="bg-primary text-on-primary px-10 py-4 text-base font-bold uppercase tracking-widest primary-glow hover:brightness-110 transition-all inline-block text-center">
+                        Únete Hoy
+                    </a>
+                    <a href="#planes" class="glass-panel text-primary border border-primary/40 px-10 py-4 text-base font-bold uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-all inline-block text-center">
+                        Ver Planes
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Beneficios -->
+        <section class="py-12 bg-surface-container-lowest border-y border-outline-variant" aria-label="Beneficios principales">
+            <div class="max-w-7xl mx-auto px-container-padding-desktop grid grid-cols-2 md:grid-cols-4 gap-gutter">
+                <div class="flex flex-col items-center text-center">
+                    <div class="glass-panel w-16 h-16 flex items-center justify-center mb-4 rounded-full" aria-hidden="true">
+                        <span class="material-symbols-outlined text-primary text-3xl">fitness_center</span>
+                    </div>
+                    <h2 class="font-display text-base font-bold text-white uppercase tracking-tight mb-1">Equipamiento Elite</h2>
+                    <p class="text-xs font-mono text-outline">Tecnología de punta</p>
+                </div>
+                <div class="flex flex-col items-center text-center">
+                    <div class="glass-panel w-16 h-16 flex items-center justify-center mb-4 rounded-full" aria-hidden="true">
+                        <span class="material-symbols-outlined text-primary text-3xl">bolt</span>
+                    </div>
+                    <h2 class="font-display text-base font-bold text-white uppercase tracking-tight mb-1">Máxima Energía</h2>
+                    <p class="text-xs font-mono text-outline">Ambiente explosivo</p>
+                </div>
+                <div class="flex flex-col items-center text-center">
+                    <div class="glass-panel w-16 h-16 flex items-center justify-center mb-4 rounded-full" aria-hidden="true">
+                        <span class="material-symbols-outlined text-primary text-3xl">favorite</span>
+                    </div>
+                    <h2 class="font-display text-base font-bold text-white uppercase tracking-tight mb-1">Salud Integral</h2>
+                    <p class="text-xs font-mono text-outline">Bienestar total</p>
+                </div>
+                <div class="flex flex-col items-center text-center">
+                    <div class="glass-panel w-16 h-16 flex items-center justify-center mb-4 rounded-full" aria-hidden="true">
+                        <span class="material-symbols-outlined text-primary text-3xl">timer</span>
+                    </div>
+                    <h2 class="font-display text-base font-bold text-white uppercase tracking-tight mb-1">Resultados Rápidos</h2>
+                    <p class="text-xs font-mono text-outline">Eficiencia probada</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Servicios -->
+        <section id="servicios" class="py-section-gap max-w-7xl mx-auto px-container-padding-desktop">
+            <div class="mb-12">
+                <h2 class="font-display text-3xl md:text-4xl font-bold text-white mb-2 uppercase tracking-tighter">Nuestros Servicios</h2>
+                <div class="h-1 w-24 bg-primary" aria-hidden="true"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+    <!-- Tarjeta 1 -->
+    <article class="glass-panel relative overflow-hidden rounded-lg flex flex-col">
+        <!-- Imagen superior de la tarjeta -->
+        <img src="img/fuerza.png" alt="Entrenamiento de Fuerza" class="w-full h-72 object-cover">
+        
+        <!-- Contenido textual con padding interior -->
+        <div class="p-gutter flex flex-col flex-grow justify-between">
+            <div>
+                <h3 class="font-display text-2xl font-bold text-primary mb-4 uppercase">Entrenamiento de Fuerza</h3>
+                <p class="text-on-surface-variant mb-6 text-sm">Programas avanzados enfocados en hipertrofia y potencia pura con seguimiento de datos en tiempo real.</p>
+            </div>
+            <a href="#contacto" class="font-mono text-xs text-primary flex items-center gap-2 uppercase tracking-widest font-bold">
+                Explorar más <span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_forward</span>
+            </a>
+        </div>
+    </article>
+
+    <!-- Tarjeta 2 -->
+    <article class="glass-panel relative overflow-hidden rounded-lg flex flex-col">
+        <img src="img/entrenamiento funcional.png" alt="Entrenamiento Funcional" class="w-full h-72 object-cover">
+        
+        <div class="p-gutter flex flex-col flex-grow justify-between">
+            <div>
+                <h3 class="font-display text-2xl font-bold text-primary mb-4 uppercase">Entrenamiento Funcional</h3>
+                <p class="text-on-surface-variant mb-6 text-sm">Mejora tu rendimiento diario y agilidad con circuitos de alta intensidad diseñados por profesionales.</p>
+            </div>
+            <a href="#contacto" class="font-mono text-xs text-primary flex items-center gap-2 uppercase tracking-widest font-bold">
+                Explorar más <span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_forward</span>
+            </a>
+        </div>
+    </article>
+
+    <!-- Tarjeta 3 -->
+    <article class="glass-panel relative overflow-hidden rounded-lg flex flex-col">
+        <img src="img/nutricion.png" alt="Asesoramiento Nutricional" class="w-full h-72 object-cover">
+        
+        <div class="p-gutter flex flex-col flex-grow justify-between">
+            <div>
+                <h3 class="font-display text-2xl font-bold text-primary mb-4 uppercase">Asesoramiento Nutricional</h3>
+                <p class="text-on-surface-variant mb-6 text-sm">Planes personalizados basados en bio-métricas para garantizar resultados óptimos y sostenibles.</p>
+            </div>
+            <a href="#contacto" class="font-mono text-xs text-primary flex items-center gap-2 uppercase tracking-widest font-bold">
+                Explorar más <span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_forward</span>
+            </a>
+        </div>
+    </article>
+</div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Planes -->
+        <section id="planes" class="py-section-gap max-w-7xl mx-auto px-container-padding-desktop">
+            <div class="text-center mb-16">
+                <h2 class="font-display text-3xl md:text-4xl font-bold text-white uppercase tracking-tighter mb-4">Planes de Membresía</h2>
+                <p class="text-on-surface-variant max-w-xl mx-auto">Elige el nivel de intensidad que mejor se adapte a tus objetivos competitivos.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter items-stretch">
+                <!-- Tarjeta Plan Básico -->
+                <article class="glass-panel p-8 flex flex-col justify-between rounded-lg">
+                    <div>
+                        <h3 class="font-display text-xl font-bold text-white uppercase mb-4">Básico</h3>
+                        <div class="flex items-baseline gap-1 mb-6">
+                            <span class="text-4xl font-bold text-primary font-mono">$49</span>
+                            <span class="text-outline text-sm">/mes</span>
+                        </div>
+                        <ul class="space-y-3 mb-8 text-sm text-on-surface-variant">
+                            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base" aria-hidden="true">check_circle</span> Acceso a máquinas 24/7</li>
+                            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base" aria-hidden="true">check_circle</span> Vestidores premium</li>
+                            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base" aria-hidden="true">check_circle</span> App de seguimiento básico</li>
+                        </ul>
+                    </div>
+                    <button class="w-full py-3 glass-panel border-primary/40 text-primary font-bold uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-all text-sm">Seleccionar</button>
+                </article>
+                <!-- Plan Recomendado (Pro) -->
+                <article class="glass-panel p-8 flex flex-col justify-between rounded-lg border-2 border-primary relative shadow-lg">
+                    <span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-primary text-on-primary px-3 py-0.5 font-mono text-xs font-bold uppercase tracking-widest rounded-sm">Recomendado</span>
+                    <div>
+                        <h3 class="font-display text-xl font-bold text-primary uppercase mb-4 mt-2">Pro</h3>
+                        <div class="flex items-baseline gap-1 mb-6">
+                            <span class="text-4xl font-bold text-primary font-mono">$89</span>
+                            <span class="text-outline text-sm">/mes</span>
+                        </div>
+                        <ul class="space-y-3 mb-8 text-sm text-on-surface">
+                            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base" aria-hidden="true">check_circle</span> Todo lo del Básico</li>
+                            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base" aria-hidden="true">check_circle</span> 4 clases grupales/mes</li>
+                            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base" aria-hidden="true">check_circle</span> Evaluación biométrica mensual</li>
+                        </ul>
+                    </div>
+                    <button class="w-full py-3 glass-panel border border-primary/40 text-primary font-bold uppercase tracking-widest hover:bg-primary hover:text-on-primary hover:primary-glow transition-all text-sm">Seleccionar</button>
+                </article>
+                <!-- Tarjeta Plan Elite -->
+                <article class="glass-panel p-8 flex flex-col justify-between rounded-lg">
+                    <div>
+                        <h3 class="font-display text-xl font-bold text-white uppercase mb-4">Elite</h3>
+                        <div class="flex items-baseline gap-1 mb-6">
+                            <span class="text-4xl font-bold text-primary font-mono">$149</span>
+                            <span class="text-outline text-sm">/mes</span>
+                        </div>
+                        <ul class="space-y-3 mb-8 text-sm text-on-surface-variant">
+                            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base" aria-hidden="true">check_circle</span> Todo lo del Pro</li>
+                            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base" aria-hidden="true">check_circle</span> Personal trainer (2h/sem)</li>
+                            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base" aria-hidden="true">check_circle</span> Acceso a zona VIP & Sauna</li>
+                        </ul>
+                    </div>
+                    <button class="w-full py-3 glass-panel border-primary/40 text-primary font-bold uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-all text-sm">Seleccionar</button>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contacto -->
+        <section id="contacto" class="py-section-gap max-w-4xl mx-auto px-container-padding-desktop">
+            <div class="glass-panel p-8 md:p-12 rounded-lg">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+                    <div>
+                        <h2 class="font-display text-3xl font-bold text-white mb-4 uppercase tracking-tight">Únete a la Élite</h2>
+                        <p class="text-on-surface-variant text-sm mb-6">Déjanos tus datos y un asesor te contactará para una sesión de diagnóstico gratuita.</p>
+                        <div class="space-y-4 text-sm">
+                            <p class="flex items-center gap-3 text-on-surface"><span class="material-symbols-outlined text-primary" aria-hidden="true">location_on</span> Av. de la Fuerza 450, Centro Tech</p>
+                            <p class="flex items-center gap-3 text-on-surface"><span class="material-symbols-outlined text-primary" aria-hidden="true">call</span> +1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <form class="space-y-4" action="#" method="POST">
+                        <div>
+                            <label for="nombre" class="sr-only">Nombre completo</label>
+                            <input id="nombre" name="nombre" class="w-full bg-[#1A1A1A] border-0 border-b border-outline-variant focus:border-primary text-white text-sm py-3 px-2" placeholder="NOMBRE COMPLETO" type="text" required>
+                        </div>
+                        <div>
+                            <label for="email" class="sr-only">Correo electrónico</label>
+                            <input id="email" name="email" class="w-full bg-[#1A1A1A] border-0 border-b border-outline-variant focus:border-primary text-white text-sm py-3 px-2" placeholder="EMAIL" type="email" required>
+                        </div>
+                        <div>
+                            <label for="objetivos" class="sr-only">Objetivos (Opcional)</label>
+                            <textarea id="objetivos" name="objetivos" class="w-full bg-[#1A1A1A] border-0 border-b border-outline-variant focus:border-primary text-white text-sm py-3 px-2" placeholder="OBJETIVOS (OPCIONAL)" rows="3"></textarea>
+                        </div>
+                        <button class="w-full bg-primary text-on-primary py-4 font-bold uppercase tracking-widest hover:brightness-110 transition-all text-sm" type="submit">
+                            Enviar Solicitud
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full py-12 border-t border-outline-variant bg-surface-container-lowest text-sm">
+        <div class="max-w-7xl mx-auto px-container-padding-desktop flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-center md:text-left">
+                <span class="font-display font-extrabold text-primary text-xl">IRON GYM</span>
+                <p class="text-xs text-outline font-mono mt-1">© 2026 IRON GYM. PRECISION STRENGTH.</p>
+            </div>
+            <nav aria-label="Navegación del pie de página">
+                <ul class="flex gap-6 text-xs font-mono text-on-surface-variant">
+                    <li><a href="#" class="hover:text-primary transition-colors">Privacidad</a></li>
+                    <li><a href="#" class="hover:text-primary transition-colors">Términos</a></li>
+                    <li><a href="#" class="hover:text-primary transition-colors">Soporte</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>
